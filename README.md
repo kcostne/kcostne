@@ -58,6 +58,7 @@ A Power BI dashboard that turns raw incident reports and employee safety feedbac
 ### NovaRetail Customer Intelligence Dashboard — Executive KPI Dashboard
 A consulting-style executive dashboard that includes KPI cards, interactive Plotly visualizations, and customer ranking tables. It also has an automated Business Insights section that summarizes key findings and recommends action items. 
 **Skills:** Python · scikit-learn · Plotly
+
 [![View Project](https://img.shields.io/badge/View_Project-1a1a2e?style=for-the-badge)](https://novaretail-kc.streamlit.app/)
 
 
