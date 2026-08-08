@@ -51,20 +51,15 @@ I'm a graduate student at Purdue University pursuing a Master's in Business Anal
 
 ## 💼 Projects
 
-### [Project Name] — [One-line hook, e.g. "Customer Segmentation with K-Means"]
-[1–2 sentence description of the problem, your approach, and the result/impact.]
-**Skills:** Python · scikit-learn · Matplotlib
-[![View Project](https://img.shields.io/badge/View_Project-1a1a2e?style=for-the-badge)](YOUR_REPO_OR_DEMO_LINK)
+### Intrepid Safety Dashboard — Turning Safety Feedback into Safety Metrics
+A Power BI dashboard that turns raw incident reports and employee safety feedback into trackable risk scores and prioritized corrective actions. 
+**Skills:** Power BI · Microsoft Forms · Excel
 
-### [Project Name] — [One-line hook]
-[1–2 sentence description of the problem, your approach, and the result/impact.]
-**Skills:** SQL · Power BI · Excel
-[![View Project](https://img.shields.io/badge/View_Project-1a1a2e?style=for-the-badge)](YOUR_REPO_OR_DEMO_LINK)
+### NovaRetail Customer Intelligence Dashboard — Executive KPI Dashboard
+A consulting-style executive dashboard that includes KPI cards, interactive Plotly visualizations, and customer ranking tables. It also has an automated Business Insights section that summarizes key findings and recommends action items. 
+**Skills:** Python · scikit-learn · Plotly
+[![View Project](https://img.shields.io/badge/View_Project-1a1a2e?style=for-the-badge)](https://novaretail-kc.streamlit.app/)
 
-### [Project Name] — [One-line hook]
-[1–2 sentence description of the problem, your approach, and the result/impact.]
-**Skills:** R · Tidyverse · Statistics
-[![View Project](https://img.shields.io/badge/View_Project-1a1a2e?style=for-the-badge)](YOUR_REPO_OR_DEMO_LINK)
 
 ---
 
